@@ -1,0 +1,1 @@
+Uses user's OpenAI API key from Settings. Without key, sample workout plans are shown.

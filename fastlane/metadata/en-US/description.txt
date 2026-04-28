@@ -1,0 +1,14 @@
+AI Fitness Coach is your personal AI-powered trainer that creates custom workout plans tailored to your goals, fitness level, and available equipment.
+
+FEATURES:
+• AI-Generated Plans — Get personalized strength, cardio, or flexibility programs in seconds using GPT-4
+• Track Every Rep — Log sets, reps, and weights for every exercise with a sleek active workout interface
+• Rest Timer — Built-in rest countdown auto-advances to the next exercise so you stay in the zone
+• Progress Charts — Visualize weekly workout volume and body-weight trends over time
+• Exercise Library — 20+ exercises with step-by-step numbered instructions and muscle group filters
+• Workout History — Full log of every session with duration, calories, and star ratings
+• Streak Tracking — Stay motivated with consecutive workout day streaks
+• Fully Offline — All your data lives on device via Core Data; no account required
+• Secure API Key — Your OpenAI key is stored only in the iOS Keychain, never transmitted elsewhere
+
+Whether you train at home with bodyweight or in a fully equipped gym, AI Fitness Coach adapts to you.

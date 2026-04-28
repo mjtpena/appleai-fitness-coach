@@ -1,0 +1,16 @@
+{
+  "age_band": {
+    "UNRESTRICTED_WEB_ACCESS": false,
+    "GAMBLING_CONTESTS": false,
+    "GAMBLING_SIMULATED": false,
+    "HORROR_FANTASY_VIOLENCE": false,
+    "MATURE_SUGGESTIVE": false,
+    "NUDITY_GRAPHIC": false,
+    "PROFANITY_CRUDE_HUMOR": false,
+    "SEXUAL_CONTENT_NUDITY": false,
+    "VIOLENCE_CARTOON": false,
+    "VIOLENCE_REALISTIC": false,
+    "VIOLENCE_REALISTIC_PROLONGED": false,
+    "MEDICAL_OR_TREATMENT_INFORMATION": false
+  }
+}
